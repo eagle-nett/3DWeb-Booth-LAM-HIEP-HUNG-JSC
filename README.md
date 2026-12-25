@@ -125,7 +125,7 @@ LHH-Virtual-Expo/
 └── README.md
 ```
 
-*Lưu ý: Cấu trúc trên thể hiện các thành phần chính của dự án. Giữ nguyên thư mục và đường dẫn tài nguyên để ứng dụng có thể tải mô hình 3D chính xác.*
+*Lưu ý: Cấu trúc chỉ thể hiện các thành phần chính của WEB.*
 
 
 ---
